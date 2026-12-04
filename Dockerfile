@@ -1,4 +1,4 @@
-FROM node:26.13-bookworm
+FROM node:26.14-bookworm
 ENV PLAYWRIGHT_BROWSERS_PATH=0
 WORKDIR /workspace
 COPY . .
