@@ -23,7 +23,7 @@
       "fast-uri": "^2.4.5",
       "@hono/node-server": "^2.0.5",
       "nanoid": "^5.1.6",
-      "hono": "^4.13.5",
+      "hono": "^4.13.26",
       "source-map-js": "^1.2.2",
       "postcss-selector-parser": "^7.1.6",
       "markdown-it": "^15.0.1",
@@ -32,9 +32,10 @@
       "katex": "^0.18.2",
       "@modelcontextprotocol/server": "^2.3.0",
       "glob": "^14.0.2",
-      "minimatch": "^11.0.1",
+      "minimatch": "^11.0.10",
       "terser": "^4.8.2",
-      "semver": "^5.7.3"
+      "semver": "^5.7.3",
+      "es-toolkit": "^1.53.1"
     }
   }
 }
